@@ -3,8 +3,8 @@
 1	User/Stakeholder can check website Home, About Us, Services, Contact Us, Login Page 
 
 **HR MANAGER(Admin)**
-* 2	Admin can register a new employee. 
-* 3	Admin can view List of existing Employees and particular information of a particular employee. 
+2.	Admin can register a new employee. 
+3.	Admin can view List of existing Employees and particular information of a particular employee. 
 * 4	Admin can delete, activate, deactivate id of a particular employee. 
 * 5	Admin can add new project with details. 
 * 6	Admin can view List of all running projects and completed Project and particular Info of a project. 
