@@ -5,6 +5,7 @@
 **HR MANAGER(Admin)**
 
 2. Admin can register a new employee. 
+
 3. Admin can view List of existing Employees and particular information of a particular employee. 
 
 4. Admin can delete, activate, deactivate id of a particular employee. 
