@@ -64,6 +64,3 @@ them.
 27. Team Member can edit their profile.
 
 all of the four modules have a common login and password changing user stories 
-
-1. klu;oi
-1. lojolii
