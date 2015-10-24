@@ -20,46 +20,46 @@
 
 **Project MANAGER**
 
-9. As an Project Manager, I can see all the project assigned to him.
+9. As an Project Manager, I can see all the project assigned to me.
 
-10. As an Project Manager, I can see the list of Team Leader and Team member assigned for particular project assigned to them.
+10. As an Project Manager, I can see the list of Team Leader and Team member assigned for particular project assigned to me.
 
-11. As an Project Manager, I can make modules for a particular project assigned to them.
+11. As an Project Manager, I can make modules for a particular project assigned to me.
 
 12. As an Project Manager, I can assign Particular Module to particular Team Leader.
 
 13. As an Project Manager, I can give report of running project to the HR.
 
-14. As an Project Manager, I can give remarks to the Team Leader module given to them.
+14. As an Project Manager, I can give remarks to the Team Leader module given to me.
 
-15. As an Project Manager, I can edit their profile.
+15. As an Project Manager, I can edit my profile.
 
 **Team Leader**
 
-16. As an Team Leader, I can see all the project assigned to them.
+16. As an Team Leader, I can see all the project assigned to me.
 
-17. As an Team Leader, I can see the list of Project Manager and team member for particular project to them.
+17. As an Team Leader, I can see the list of Project Manager and team member for particular project to me.
 
-18. As an Team Leader, I can make parts for a particular module assigned to them.
+18. As an Team Leader, I can make parts for a particular module assigned to me.
 
 19. As an Team Leader, I can assigned Particular part of module to particular team member.
 
 20. As an Team Leader, I can give report of running project to the Project Manager.
 
-21. As an Team Leader, I can give remarks to the Team Member module given to them.
+21. As an Team Leader, I can give remarks to the Team Member module given to me.
 
-22. As an Team Leader, I can edit their profile.
+22. As an Team Leader, I can edit my profile.
 
 **Team Member**
 
-23. As an Team Member, I can see all the project part assigned to them.
+23. As an Team Member, I can see all the project part assigned to me.
 
-24. As an Team Member, I can see the list of Project Manager and Team Leader for particular project to them.
+24. As an Team Member, I can see the list of Project Manager and Team Leader for particular project to me.
 
 25. As an Team Member, I can give report of running project to the Team Leader.
 
-26. As an Team Member, I can give remarks to the Team Member module given to them.
+26. As an Team Member, I can give remarks to the Team Member module given to me.
 
-27. As an Team Member, I can edit their profile.
+27. As an Team Member, I can edit my profile.
 
 all of the four modules have a common login and password changing user stories 
