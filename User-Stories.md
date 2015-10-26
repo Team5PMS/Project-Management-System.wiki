@@ -18,7 +18,7 @@
 
 8. As an Admin, I can generate salary of all employees.
 
-**Project MANAGER**
+**PROJECT MANAGER**
 
 9. As an Project Manager, I can see all the project assigned to me.
 
@@ -34,7 +34,7 @@
 
 15. As an Project Manager, I can edit my profile.
 
-**Team Leader**
+**TEAM LEADER**
 
 16. As an Team Leader, I can see all the project assigned to me.
 
@@ -50,7 +50,7 @@
 
 22. As an Team Leader, I can edit my profile.
 
-**Team Member**
+**TEAM MEMBER**
 
 23. As an Team Member, I can see all the project part assigned to me.
 
